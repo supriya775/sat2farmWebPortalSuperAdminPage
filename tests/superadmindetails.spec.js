@@ -10,4 +10,8 @@ test("Super Admin Details Page",async({page})=>{
     await loginpage.NavigatorLogin("1111199990","test@9990");
 
     await superadmindetails.verifyAdminDetails();
+    await superadmindetails.adminClick();
+    await expect(page).toHaveURL("https://www.sat2farm.com/admin.php");
+    await superadmindetails.farmerClick();
+    await expect(page).toHaveURL("https://www.sat2farm.com/user.php");
 })
