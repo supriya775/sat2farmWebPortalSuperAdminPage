@@ -4,16 +4,10 @@ pipeline {
 
     environment {
         CI = 'true'
+        PATH = "/home/user/.nvm/versions/node/v22.23.5/bin:${env.PATH}"
     }
 
     stages {
-        stage('Checkout') {
-            steps {
-                checkout scm
-            }
-        }
-
-        // ADD THIS STAGE HERE
         stage('Check Node and npm') {
             steps {
                 sh '''
@@ -29,7 +23,6 @@ pipeline {
             }
         }
 
-        // Existing stage
         stage('Install Dependencies') {
             steps {
                 sh 'npm ci'
