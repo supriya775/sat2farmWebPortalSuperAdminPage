@@ -10,13 +10,16 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.47.2",
+    "@playwright/test": "^1.48.2",
     "@types/node": "^26.6.6",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "playwright": "^1.48.2",
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "playwright": "^1.47.2",
     "playwright-core": "^1.47.2",
-    "undici-types": "^8.9.0"
+    "undici-types": "^8.9.0",
+    "winston": "^3.19.0"
   }
 }
